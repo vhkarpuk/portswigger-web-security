@@ -12,5 +12,5 @@ File upload vulnerabilities arise when the application accepts a file and later 
 | 02 | [Web shell upload via Content-Type restriction bypass](02-web-shell-upload-via-content-type-restriction-bypa.md) | Apprentice | Content-Type bypass | ⬜ |
 | 03 | [Web shell upload via path traversal](03-web-shell-upload-via-path-traversal.md) | Practitioner | Upload + path traversal in filename | ⬜ |
 | 04 | [Web shell upload via extension blacklist bypass](04-web-shell-upload-via-extension-blacklist-bypass.md) | Practitioner | Blacklist bypass (.phtml / .htaccess) | ⬜ |
-| 05 | [Web shell upload via obfuscated file extension](05-web-shell-upload-via-obfuscated-file-extension.md) | Practitioner | Null byte / double extension | ⬜ |
-| 06 | [Remote code execution via polyglot web shell upload](06-remote-code-execution-via-polyglot-web-shell-uploa.md) | Practitioner | Polyglot (image + PHP) | ⬜ |
+| 05 | [Web shell upload via obfuscated file extension](05-web-shell-upload-via-obfuscated-file-extension.md) | Practitioner | Null byte / double extension | ✅ |
+| 06 | [Remote code execution via polyglot web shell upload](06-remote-code-execution-via-polyglot-web-shell-uploa.md) | Practitioner | Polyglot (image + PHP) | ✅ |
