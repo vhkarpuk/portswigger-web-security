@@ -12,5 +12,5 @@ JSON Web Tokens carry authentication state the server must verify on every reque
 | 02 | [JWT authentication bypass via flawed signature verification](02-jwt-authentication-bypass-via-flawed-signature-ver.md) | Apprentice | alg: "none" | ✅ |
 | 03 | [JWT authentication bypass via weak signing key](03-jwt-authentication-bypass-via-weak-signing-key.md) | Practitioner | Key brute-force (hashcat) | ✅ |
 | 04 | [JWT authentication bypass via jwk header injection](04-jwt-authentication-bypass-via-jwk-header-injection.md) | Practitioner | Key injection via jwk header | ✅ |
-| 05 | [JWT authentication bypass via jku header injection](05-jwt-authentication-bypass-via-jku-header-injection.md) | Practitioner | Injection via jku (key URL) | ⬜ |
+| 05 | [JWT authentication bypass via jku header injection](05-jwt-authentication-bypass-via-jku-header-injection.md) | Practitioner | Attacker-controlled JWK Set via jku | ✅ |
 | 06 | [JWT authentication bypass via kid header path traversal](06-jwt-authentication-bypass-via-kid-header-path-trav.md) | Practitioner | kid + path traversal | ⬜ |
