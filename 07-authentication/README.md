@@ -14,4 +14,4 @@ Authentication vulnerabilities are flaws in how the application verifies identit
 | 04 | [2FA broken logic](04-2fa-broken-logic.md) | Practitioner | 2FA poorly bound to session | ✅ |
 | 05 | [Brute-forcing a stay-logged-in cookie](05-brute-forcing-a-stay-logged-in-cookie.md) | Practitioner | Brute-force "remember me" cookie | ⬜ |
 | 06 | [Offline password cracking](06-offline-password-cracking.md) | Practitioner | Stored XSS + offline MD5 cracking | ✅ |
-| 07 | [Password reset poisoning via middleware](07-password-reset-poisoning-via-middleware.md) | Practitioner | Reset poisoning via header (optional) | ⬜ |
+| 07 | [Password reset poisoning via middleware](07-password-reset-poisoning-via-middleware.md) | Practitioner | Reset poisoning via header (optional) | ✅ |
